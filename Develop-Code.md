@@ -67,32 +67,36 @@ it's just a typo-fix which might not be copyrightable in all jurisdictions).
 ### Exceptions in Licensing
 
 There is third-party code in Calamares. The licenses for that
-third-party code are included, and are GPLv2-or-later (for use in Calamares, that means
-GPLv3-or-later), LGPLv2 and LGPLv2.1 and LGPLv3, MIT (2-clause) and BSD (3-clause).
-See the `LICENSES/` directory for the texts, and `3rdparty/` for most of the relevant code.
+third-party code are included, and are GPLv2-or-later (for use in Calamares,
+that means
+GPLv3-or-later), LGPLv2 and LGPLv2.1 and LGPLv3, MIT (2-clause) and BSD
+(3-clause).
+See the `LICENSES/` directory for the texts, and `3rdparty/` for most of the
+relevant code.
 
-Some **scripts** related to Calamares are released under a BSD (2-clause) license.
-They are not part of the Calamares executable, but are used in the production
-process (e.g. the translation-support scripts). These are liberally licensed since
-they can easily be adopted by other projects.
+Some **scripts** related to Calamares are released under a BSD (2-clause)
+license. They are not part of the Calamares executable, but are used in the
+production process (e.g. the translation-support scripts). These are liberally
+licensed since they can easily be adopted by other projects.
 
 The `.reuse/dep5` file has another collection of exceptions.
 
 ## C++ Style
 
-> When in doubt, look at existing code for style guidance and
-> match that. Then apply the formatting tools.
+> The best thing to use is the formatting tool. Just run `ci/calamaresstyle`
+> on code before committing it.
 
 This formatting guide applies to C++ code only.
 
 * Spaces, not tabs.
 * Indentation is 4 spaces.
 * Lines should be limited to 90 characters.
-* Spaces between brackets and argument functions, including for template arguments.
-* No space before brackets, except for keywords, for example `function( argument )` but
+* Spaces between brackets and argument functions, including template arguments.
+* No space before brackets, except for keywords, for example
+  `function( argument )` but
   `if ( condition )`.
-* For pointer and reference variable declarations, put a space before the variable name
-  and no space between the type and the `*` or `&`, e.g. `int* p`.
+* For pointer and reference variable declarations, put a space before the
+  variable name and no space between the type and the `*` or `&`, e.g. `int* p`.
 * `for`, `if`, `else`, `while` and similar statements put the braces on
   the next line. Always use braces.
 * Function and class definitions have their braces on separate lines.
@@ -100,7 +104,7 @@ This formatting guide applies to C++ code only.
 * `CamelCase.{cpp,h}` style file names.
 * Lambdas are preferrably indented to a 4-space tab, even when passed as an
   argument to functions.
-* Use C++14 features; avoid `foreach`, for instance.
+* Use C++17 features; avoid `foreach`, for instance.
 
 Example:
 ```
@@ -128,14 +132,15 @@ MyClass::myMethod( QStringList list, const QString& name )
 }
 ```
 
-You can use `clang-format` (version 7 or later) to have Calamares sources formatted
-the right way. There is a `.clang-format` file that specifies the details.
+You can use `clang-format` (version 8 or later) to have Calamares sources
+formatted the right way. There is a `.clang-format` file that specifies the
+details.
 
 **NOTE:** There is a shell script `ci/calamaresstyle` which uses a combination
-of astyle and clang-format to apply the full style guide. It should be run at least
-once on a code branch that is about to be merged-in, on files modified in that branch.
-Commit style-changes separately from functional changes (and prefer doing the functional
-changes in the right style to begin with).
+of astyle and clang-format to apply the full style guide. It should be run at
+least once on a code branch that is about to be merged-in, on files modified in
+that branch. Commit style-changes separately from functional changes (and
+prefer doing the functional changes in the right style to begin with).
 
 **NOTE:** An .editorconfig file is included to assist with formatting. In
 order to take advantage of this functionality you will need to acquire the
@@ -189,24 +194,25 @@ Use include guards, not `#pragma once`. Use "namespaced" include guards.
 
 ### C++ tips
 
-All C++11 and C++14 features are acceptable, and the use of new C++14 features is encouraged when
-it makes the code easier to understand and more maintainable.
+All C++11, C++14 and C++17 features are acceptable, and the use of new C++17
+features is encouraged when it makes the code easier to understand and more
+maintainable.
 
-The use of `nullptr` is preferred over the use of `0` or `NULL`.
+The use of `nullptr` is required over the use of `0` or `NULL`.
 
-For all containers, the
-range-based `for` syntax introduced with C++11 is preferred.
+For all containers, the range-based `for` syntax introduced with C++11 is
+preferred.
 
 When re-implementing a virtual method, always add the `override` keyword.
 
-Try to keep your code const correct. Declare methods const if they don't mutate the
-object, and use const variables. It improves safety, and also makes it easier to
-understand the code.
+Try to keep your code const correct. Declare methods const if they don't mutate
+the object, and use const variables. It improves safety, and also makes it
+easier to understand the code.
 
-For the Qt signal-slot system, the new (Qt5) syntax is to be preferred because it allows
-the compiler to check for the existence of signals and slots. As an added benefit, the
-new syntax can also be used with `tr1::bind` and C++11 lambdas. For more information, see
-the [Qt wiki][2].
+For the Qt signal-slot system, the new (Qt5) syntax is to be preferred because
+it allows the compiler to check for the existence of signals and slots. As an
+added benefit, the new syntax can also be used with `tr1::bind` and C++11
+lambdas. For more information, see the [Qt wiki][2].
 
 Example:
 ```
@@ -236,7 +242,8 @@ some PEP8 guidelines.
 Use `cDebug()` from `utils/Logger.h`. You can pass a debug-level to the
 macro (6 is debugging, higher is less important). Use `cWarning()` for warning
 messages (equivalent to level 2) and `cError()` for errors (level 1). Warnings
-and errors will add relevant text automatically. See `libcalamares/utils/Logger.h`
+and errors will add relevant text automatically. See
+`libcalamares/utils/Logger.h`
 for details.
 
 For log messages that are continued across multiple calls to `cDebug()`,
@@ -253,7 +260,8 @@ see the header for more details.
 
 ### Python Logging
 
-In Python modules, `libcalamares.utils` provides methods `debug()` and `warning()`
+In Python modules, `libcalamares.utils` provides methods `debug()` and
+`warning()`
 which take a single string to output.
 
 
