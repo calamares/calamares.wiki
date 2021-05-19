@@ -25,8 +25,8 @@ images, not the people who eventually install those images
 
 * [Bug Reports](https://github.com/calamares/calamares/issues)
 * [Continuous Integration](https://travis-ci.org/calamares/calamares)
-* [IRC](irc://irc.freenode.net/calamares) - #calamares on Freenode
-  ([webchat](https://webchat.freenode.net/?randomnick=1&channels=%23calamares))
+* [![Chat on IRC](https://img.shields.io/badge/IRC-Freenode%20%23calamares-green)](https://webchat.freenode.net/?randomnick=1&channels=%23calamares)
+* [![Join us on Matrix](https://img.shields.io/badge/Matrix-%23calamares:kde.org-blue)](https://webchat.kde.org/#/room/%23calamares:kde.org)
 
 ## How to Help
 
@@ -67,11 +67,8 @@ documentation on specialized topics like [LUKS](Deploy-LUKS))
 
 ## User's Guide
 
-The [user's guide](Use-Guide) is intended to be generic instructions for
-installing with Calamares, describing the various end-user visible parts
-of the installation process. This is intended as a *starting point* for
-distribution documentation, not as a replacement for it.
-
+The [user's guide](https://calamares.io/docs/users-guide/) is intended to be generic instructions for
+installing with Calamares. It is on the main Calamares website, not in this wiki.
 
 ## Translator's Guide
 
