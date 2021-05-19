@@ -11,7 +11,6 @@
 - [Design](Develop-Design)
 - [Global Storage](Develop-GlobalStorage)
 
-# Test, Translate and Use
+# Test and Translate
 - [Tester's Guide](Test-Guide)
 - [Translator's Guide](Translate-Guide)
-- [User's Guide](Use-Guide)
