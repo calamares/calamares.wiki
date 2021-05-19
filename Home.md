@@ -19,7 +19,7 @@ ISO and memory-stick images. It does **not** mean that
 Calamares, as provided in source, can install any Linux.
 *Users* of Calamares are the people who make the distribution
 images, not the people who eventually install those images
-(although there's a [user's guide](Use-Guide) too).
+(although there's a [user's guide](https://calamares.io/docs/users-guide/) on the main Calamares website, too).
 
 ## Support
 
