@@ -95,7 +95,7 @@ Calamares ships the `luksopenswaphookcfg` module, whose goal is to write the con
 
 If you have such a system, simply **add the `luksopenswaphookcfg` module** to your main `exec` phase in `settings.conf`, after `mount` but before `initcpiocfg`/`initcpio`. In this case, no further action is needed (besides making sure that `mkinitcpio-openswap` is in fact available on your target rootfs image).
 
-If your system does not use `mkinitcpio`, you will need to roll out a custom solution. In this case, the Calamares team would be happy to assist and accept pull requests to merge such a solution upsteam (feel free to reach out to us in #calamares on irc.freenode.net). Generally, what you need to provide is:
+If your system does not use `mkinitcpio`, you will need to roll out a custom solution. In this case, the Calamares team would be happy to assist and accept pull requests to merge such a solution upsteam (feel free to reach out to us via chat or GitHub issues). Generally, what you need to provide is:
 
 1. a hook or script for your initramfs builder mechanism, with the goal of LUKS-unlocking inside the initramfs not just the root partition but also the swap partition, using the keyfile that `luksbootkeyfile` generated and that you had previously told your initramfs builder to bake into the initramfs (this component is `mkinitcpio-openswap` in the `mkinitcpio` world);
 
