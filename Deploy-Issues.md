@@ -3,6 +3,28 @@
 > These are (historically) documented known "gotchas" when deploying
 > Calamares. Typically they are configuration issues and bugs in
 > external tools used by Calamares during system installation.
+>
+> The "gotchas" are grouped by year, since they do tend to
+> be tied to specific releases of other software and what was relevant
+> in 2018 **probably** is no longer relevant today.
+
+## 2021
+
+### f2fs and btrfs interation
+
+(*From issue #117, 2021-09-17)
+
+The `mkfs.f2fs` tool writes f2fs metadata onto a disk, but does not
+erase btrfs metadata (at offset 64kiB on the disk) that was there
+previously; other tools, including the Linux kernel, may still see
+the disk as btrfs. An upstream bug report has been filed, but versions up to
+1.14.0 are still affected.
+
+
+## 2018
+
+> The 2018 issues are all resolved by consistently updating other
+> software to recent (in 2021) releases.
 
 ### xfsprogs 4.16 onward will fail grub install
 
@@ -54,6 +76,14 @@ ext4 = {
 ```
 
 This issue will also affect any other installer or even a manual install, unless the application or the user explicitly disables those flags.
+
+
+## 2014
+
+> While the issue is old, dealing with automount behavior of the
+> live system remains a relevant topic: some desktop environments
+> do their **own** automount, so you may need to chase local
+> configuration settings as well.
 
 ### systemd automount generators
 
