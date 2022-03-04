@@ -1,6 +1,6 @@
 # Deployer's Guide
 
-> Calamares is designer to be thoroughly configurable and suitable for
+> Calamares is designed to be thoroughly configurable and suitable for
 > a wide range of use cases, but it is not an end-user application,
 > nor is its configuration something end-users should be concerned
 > about. Deployers of Calamares -- that is, distro's and OEMs who use
