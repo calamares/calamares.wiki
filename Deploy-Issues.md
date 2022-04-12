@@ -29,6 +29,8 @@ GRUB> configfile $cmdpath/grub.cfg
 The solution is to configure Calamares with a suitable `bootloader.conf`
 file. In particular, set *efiBootloaderId* to `debian`.
 
+- [StackExchange post about GRUB $prefix](https://unix.stackexchange.com/questions/625776/how-to-set-the-default-prefix-for-grub-efi)
+
 
 ## 2021
 
