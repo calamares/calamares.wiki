@@ -8,11 +8,33 @@
 > be tied to specific releases of other software and what was relevant
 > in 2018 **probably** is no longer relevant today.
 
+## 2022
+
+### Debian GRUB + EFI
+
+The Debian GRUB EFI packages ship a `grubx64.efi` file that has
+`debian` hard-coded as the bootloader ID. This means that installing
+the bootloader anywhere other than `/EFI/debian` will result in the
+system booting to an emergency `GRUB>` prompt, rather than a working
+system.
+
+A workaround from the `GRUB>` prompt is to tell GRUB where to find
+the rest of its configuration (this will start the menu normally,
+but needs to be done at each reboot):
+
+```
+GRUB> configfile $cmdpath/grub.cfg
+```
+
+The solution is to configure Calamares with a suitable `bootloader.conf`
+file. In particular, set *efiBootloaderId* to `debian`.
+
+
 ## 2021
 
 ### f2fs and btrfs interation
 
-(*From issue #117, 2021-09-17)
+(*From issue #117, 2021-09-17*)
 
 The `mkfs.f2fs` tool writes f2fs metadata onto a disk, but does not
 erase btrfs metadata (at offset 64kiB on the disk) that was there
