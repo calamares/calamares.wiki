@@ -71,7 +71,7 @@ It is possible to style Calamares at a much more fine-grained level
 using Qt Stylesheets. These are basically CSS styles where the CSS
 selectors apply to widget classes or specific widgets.
 
-An overview of Qt Stylesheets is [here][https://doc.qt.io/qt-5/stylesheet-examples.html].
+An overview of Qt Stylesheets is [here](https://doc.qt.io/qt-5/stylesheet-examples.html).
 
 If a branding component ships a `stylesheet.qss` next to the `branding.desc`
 file, that stylesheet will be loaded and used by Calamares.
