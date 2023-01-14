@@ -1,4 +1,4 @@
-# Calamares Configuration
+# Calamares Configuration,
 
 Each sample configuration file contains documentation on the options it
 contains (it not, it's a bug and you should file an issue).
