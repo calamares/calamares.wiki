@@ -1,5 +1,5 @@
 # Deploy
-- [Guide](Deploy-Guide)
+
 - [Known Issues](Deploy-Issues)
 - [Configuration](Deploy-Configuration)
 - [OEM Mode](Deploy-OEM)
