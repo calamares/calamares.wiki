@@ -11,7 +11,7 @@
 > using Calamares as a framework / application for installing a Linux system.
 > There is also generic *user* documentation that applies to installing-your-
 > system, which might be used by a distro as a basis for their own installer
-> documentation..
+> documentation.
 
 For Calamares, *universal* means that Calamares can be configured
 for any Linux distribution to act as installer for that distribution's
