@@ -57,7 +57,7 @@ While developing Calamares, it needs [testing](Test-Guide) on virtual or physica
 ## Deployer's Guide
 
 The [deployer's guide](Deploy-Guide) describes how to deploy
-Calamares in your distribuion Live CD or other medium. This is the
+Calamares in your distribution Live CD or other medium. This is the
 guide to read when Calamares works and runs properly on your development
 systems, and you're ready to integrate it with the distribution's install medium.
 
