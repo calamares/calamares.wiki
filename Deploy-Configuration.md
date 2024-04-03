@@ -1,7 +1,7 @@
 # Calamares Configuration
 
 Each sample configuration file contains documentation on the options it
-contains (it not, it's a bug and you should file an issue).
+contains (if not, it's a bug and you should file an issue).
 
 The top-level configuration of Calamares is done in
 [`settings.conf`][settings.conf], the file which defines which modules
