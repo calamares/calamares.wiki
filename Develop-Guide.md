@@ -143,7 +143,7 @@ or `-h` flags to see a description.
 By default, `deploycala.py` updates all the packages on the system and
 builds the *calamares* (default) branch. I find myself mostly using it like this:
 ```
-$ python3 deploycala.py -n -N
+python3 deploycala.py -n -N
 ```
 
 The `-N` flag avoids downloading the script again (it auto-updates) and
