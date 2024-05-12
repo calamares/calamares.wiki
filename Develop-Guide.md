@@ -28,11 +28,11 @@ the same URL.
 
 Clone Calamares from GitHub, run CMake, and compile it:
 ```
-$ git clone https://github.com/calamares/calamares.git
-$ mkdir calamares/build
-$ cd calamares/build
-$ cmake -DCMAKE_BUILD_TYPE=Debug ..
-$ make
+git clone https://github.com/calamares/calamares.git
+mkdir calamares/build
+cd calamares/build
+cmake -DCMAKE_BUILD_TYPE=Debug ..
+make
 ```
 
 See below for a list of CMake variables that influence the Calamares
@@ -42,14 +42,14 @@ This will give you a debug build of Calamares, with debug symbols.
 It can then be run straight from the `build` directory without installing in
 one of the following ways:
 ```
-$ ./calamares -d
-$ sudo ./calamares -d
-$ pkexec ./calamares -d
+./calamares -d
+sudo ./calamares -d
+pkexec ./calamares -d
 ```
 
 To start it in `gdb`:
 ```
-$ sudo gdb ./calamares
+sudo gdb ./calamares
 (gdb) run -d
 ```
 
@@ -64,7 +64,7 @@ The source comes with configuration files that are a bit silly, but serve
 to demonstrate the whole system. You can copy the example `settings.conf`
 into the build-directory:
 ```
-$ cp ../settings.conf .
+cp ../settings.conf .
 ```
 
 
@@ -130,8 +130,9 @@ Setting up a permanent development environment is **not** a design goal.
 
 The tool is permanently hosted on ``calamares.io`` for convenience. It is very easy to get it up and running on a live system:
 ```
-$ curl -LO https://calamares.io/deploycala.py
-$ python3 deploycala.py
+curl -LO https://calamares.io/deploycala.py
+
+python3 deploycala.py
 ```
 
 ## Script usage
